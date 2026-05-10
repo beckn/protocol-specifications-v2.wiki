@@ -1,0 +1,1 @@
+Copyright © 2026 Networks for Humanity Foundation. Licensed under CC-BY-NC-SA 4.0 International.
