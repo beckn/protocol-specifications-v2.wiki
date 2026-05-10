@@ -1,46 +1,17 @@
 # Beckn Architecture, Design Philosophy and Principles
-> Request for Comments
-## Document Details
-
-- **ID:** NFH-001
-- **Status:** Draft.
-- **Authors:** Ravi Prakash.
-- **Created:** 2026-03-03.
-- **Updated:** 2026-04-07.
-- **Version history:** No commits found on `main` for `docs/02_Design_Philosophy.md`.
-- **Latest editor's draft:** Click [here](https://github.com/beckn/protocol-specifications-v2/blob/draft/docs/02_Design_Philosophy.md).
-- **Implementation report:** Not applicable (architecture principles RFC).
-- **Stress test report:** Inputs for stress testing strategy are captured in derived principles.
-- **Conformance impact:** Informative for architecture decisions, with normative guidance inside Section 5.
-- **Security/privacy implications:** Defines security-by-design architecture constraints, including signature and receipt semantics.
-- **Replaces / Relates to:** Supersedes the prior non-template version of `02_Design_Philosophy.md`; aligned with `api/v2.0.0/beckn.yaml` and Beckn architecture documentation.
-- **Feedback - Issues:** Click [here](https://github.com/beckn/protocol-specifications-v2/issues?q=is%3Aissue+label%3A%22RFC-002%22).
-- **Feedback - Discussions:** Click [here](https://github.com/beckn/protocol-specifications-v2/discussions?discussions_q=label%3A%22RFC-002%22).
-- **Feedback - Pull Requests:** Click [here](https://github.com/beckn/protocol-specifications-v2/pulls?q=is%3Apr+label%3A%22RFC-002%22).
-- **Errata:** To be published.
-
-## Abstract
-
-This RFC defines the architectural philosophy and derived principles that guide Beckn Protocol v2 decisions, aligning transport contracts, asynchronous interaction patterns, catalog-first discovery, and contract-centric modeling with the canonical v2 artifacts and documentation.
 
 ## Table of Contents
-
-- [Beckn Architecture Design Philosophy and Principles](#beckn-architecture-design-philosophy-and-principles)
-        - [Request for Comments](#request-for-comments)
-  - [Document Details](#document-details)
-  - [Abstract](#abstract)
-  - [Table of Contents](#table-of-contents)
-  - [Introduction](#introduction)
-  - [Specification](#specification)
-    - [Design Principles](#design-principles)
-    - [Network Actors](#network-actors)
-    - [API Surface and Interaction Model](#api-surface-and-interaction-model)
-    - [Conformance Requirements and Alignment Notes](#conformance-requirements-and-alignment-notes)
-    - [Security, Migration, and Evolution Notes](#security-migration-and-evolution-notes)
-    - [Examples](#examples)
-  - [Conclusion](#conclusion)
-  - [Acknowledgements](#acknowledgements)
-  - [References](#references)
+- [Introduction](#introduction)
+- [Specification](#specification)
+  - [Design Principles](#design-principles)
+  - [Network Actors](#network-actors)
+  - [API Surface and Interaction Model](#api-surface-and-interaction-model)
+  - [Conformance Requirements and Alignment Notes](#conformance-requirements-and-alignment-notes)
+  - [Security, Migration, and Evolution Notes](#security-migration-and-evolution-notes)
+  - [Examples](#examples)
+- [Conclusion](#conclusion)
+- [Acknowledgements](#acknowledgements)
+- [References](#references)
 
 ## Introduction
 
@@ -142,16 +113,3 @@ Catalog Infra: /catalog/publish, /catalog/on_publish, /catalog/subscription, /ca
 ## Conclusion
 
 This RFC establishes a durable architectural baseline for Beckn Protocol v2 by consolidating the philosophy, topology, interaction model, and conformance expectations into a single structure. It does not introduce wire-level migration; relative to the initial draft, this revision primarily restructures the RFC and aligns its wording with the canonical v2.0.0 architecture artifacts.
-
-## Acknowledgements
-
-This RFC builds on the Beckn v2 OpenAPI contract, Beckn architecture documentation, and the broader Beckn community effort that shaped the protocol's transport, discovery, and trust model.
-
-## References
-
-- Keyword definitions: Click [here](./00_Keyword_Definitions.md)
-- Canonical OpenAPI artifact: `api/v2.0.0/beckn.yaml`
-- Beckn protocol overview: Click [here](https://docs.beckn.io/introduction-to-beckn/beckn-protocol)
-- Universal Value-Exchange Fabric overview: Click [here](https://docs.beckn.io/introduction-to-beckn/fabric-the-value-exchange-infrastructure)
-- Catalog publishing reference: Click [here](https://docs.beckn.io/introduction-to-beckn/fabric-the-value-exchange-infrastructure/publish-catalogs-using-catalg)
-- Trusted networks and registry reference: Click [here](https://docs.beckn.io/introduction-to-beckn/fabric-the-value-exchange-infrastructure/build-trusted-networks-using-registr)
