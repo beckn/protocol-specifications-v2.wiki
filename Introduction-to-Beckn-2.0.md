@@ -1,18 +1,3 @@
-# Beckn Architecture, Design Philosophy and Principles
-
-## Table of Contents
-- [Introduction](#introduction)
-- [Specification](#specification)
-  - [Design Principles](#design-principles)
-  - [Network Actors](#network-actors)
-  - [API Surface and Interaction Model](#api-surface-and-interaction-model)
-  - [Conformance Requirements and Alignment Notes](#conformance-requirements-and-alignment-notes)
-  - [Security, Migration, and Evolution Notes](#security-migration-and-evolution-notes)
-  - [Examples](#examples)
-- [Conclusion](#conclusion)
-- [Acknowledgements](#acknowledgements)
-- [References](#references)
-
 ## Introduction
 
 Beckn has evolved into a multi-service value-exchange fabric spanning discovery, transaction, fulfillment, post-fulfillment, and infrastructure APIs. Without a formal architectural baseline, changes to API surface, actor roles, transport behavior, and schema semantics can drift across implementations. This RFC provides that baseline so protocol evolution remains coherent and aligned with the canonical v2 artifacts.
