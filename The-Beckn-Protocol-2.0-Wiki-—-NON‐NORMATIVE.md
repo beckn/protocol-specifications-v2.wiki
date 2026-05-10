@@ -1,6 +1,5 @@
-This wiki is a non-normative companion to the [`protocol-specifications-v2`](https://github.com/beckn/protocol-specifications-v2) repository. It provides orientation, summaries, and navigational guides to help contributors and implementers find what they need.
-
-**All normative authority resides in the repository itself** — in the RFCs under `docs/`, the OpenAPI contract at `api/v2.0.0/beckn.yaml`, and the schemas under `schemas/`. When in doubt, the codebase wins.
+> This wiki is a non-normative companion to the [`protocol-specifications-v2`](https://github.com/beckn/protocol-specifications-v2) repository. It provides orientation, summaries, and navigational guides to help contributors and implementers find what they need.
+> **All normative authority resides in the repository itself** — in the RFCs under `docs/`, the OpenAPI contract at `api/v2.0.0/beckn.yaml`, and the schemas under `schemas/`. When in doubt, the codebase wins.
 
 ---
 
@@ -9,16 +8,6 @@ This wiki is a non-normative companion to the [`protocol-specifications-v2`](htt
 Beckn Protocol v2 is an open, interoperability standard for value-exchange across independently operated platforms. It defines how a **Consumer Node**, a **Provider Node**, a **Discovery Service**, and the **NFH Fabric** (Fabric Registry + Cataloging Service) communicate to enable discovery, transaction, fulfillment, and post-fulfillment workflows across any domain.
 
 The protocol is governed by the [Networks for Humanity Foundation (NFH)](https://github.com/beckn) and published under CC-BY-NC-SA 4.0 International.
-
----
-
-## Wiki Pages
-
-| Page | What it covers |
-|---|---|
-| [Architecture, Design Philosophy, and Protocol Stack](./Beckn-Protocol-v2-Architecture) | Design principles, network actor topology, the six-layer protocol stack, API surface, and interaction patterns |
-
-More pages will be added as RFCs are ratified and implementation guidance is developed.
 
 ---
 
@@ -45,16 +34,7 @@ protocol-specifications-v2/     (draft branch)
 
 ---
 
-## RFC Index
-
-| RFC | Title | Status |
-|---|---|---|
-| [NFH-001](https://github.com/beckn/protocol-specifications-v2/blob/draft/docs/02_Design_Philosophy.md) | Architecture, Design Philosophy and Principles | Draft |
-| [NFH-003](https://github.com/beckn/protocol-specifications-v2/blob/draft/docs/03_The_Beckn_Protocol_Stack.md) | The Beckn Protocol Stack | Draft |
-
----
-
-## Feedback and Contributions
+## Contributing
 
 All contributions flow through the Fabric Working Group. The stages are:
 
