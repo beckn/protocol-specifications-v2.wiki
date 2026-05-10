@@ -1,14 +1,10 @@
-## Introduction
+# Introduction
 
 Beckn has evolved into a multi-service value-exchange fabric spanning discovery, transaction, fulfillment, post-fulfillment, and infrastructure APIs. Without a formal architectural baseline, changes to API surface, actor roles, transport behavior, and schema semantics can drift across implementations. This RFC provides that baseline so protocol evolution remains coherent and aligned with the canonical v2 artifacts.
 
 The architectural intent is to keep transport behavior explicit, preserve semantic interoperability across domains and regions, and allow new actor roles and value-exchange patterns to emerge without redesigning the core structure. This motivates a catalog-first discovery model, asynchronous business workflows with synchronous acknowledgements, and generalized contract abstractions that remain reusable across use cases.
 
-## Specification
-
-The key words MUST, SHOULD, and MAY in this document are to be interpreted as described in Click [here](./00_Keyword_Definitions.md).
-
-### Design Principles
+# Design Principles
 
 1. **Decentralization**: Any evolution in the protocol MUST enable decentralization of the associated ecosystem. In the context of value-exchange, the further we move towards the edges of a value-exchange transaction, the more choice, optionality, and agency MUST emerge as a consequence. 
 2. **Fabric-driven:** Any evolution in the protocol MUST emerge as a consequence of evolution in the NFH Fabric. That means, any feature request MUST be a fabric feature request and not a protocol feature request. Based on the discussions following the feature request, a decision whether to support that feature as a run-time fabric feature, or a protocol feature will be taken. 
@@ -18,7 +14,7 @@ The key words MUST, SHOULD, and MAY in this document are to be interpreted as de
 6. **Reusability via abstraction:** Core concepts MUST remain abstract enough to be reused across diverse domains and regional deployments.
 7. **Trust by design:** Mandatory signatures and `CounterSignature` acknowledgements MUST remain baseline transport behavior.
 
-### Network Actors
+# Network Actors
 
 Beckn Protocol v2 specification is designed to run as a layered stack built on a Universal Value Exchange Fabric:
 
@@ -58,11 +54,11 @@ Beckn APIs SHOULD remain action-addressable through named paths per action to pr
 
 The request envelope MUST include `context` and `message`. Implementations MUST enforce `Authorization` signature validation and MUST support standard response families: `Ack`, `AckNoCallback`, `NackBadRequest`, `NackUnauthorized`, and `ServerError`. The transaction model SHOULD remain centered on generalized `Contract` entities and related abstractions for cross-domain compatibility. Schema semantics SHOULD remain composable through JSON-LD-compatible extension containers.
 
-### Conformance Requirements and Alignment Notes
+# Conformance Requirements and Alignment Notes
 
 Architecture-level protocol changes to envelope, security, or acknowledgement semantics MUST be reviewed as interoperability-impacting changes. Implementations MUST treat `api/v2.0.0/beckn.yaml` as the source contract for v2.0.x endpoint and envelope behavior. Beckn deployments SHOULD preserve asynchronous request and callback semantics for lifecycle actions. Infrastructure capabilities such as publish, subscribe, pull, and search SHOULD be implemented as protocol-visible APIs where applicable.
 
-### Security, Migration, and Evolution Notes
+# Security, Migration, and Evolution Notes
 
 This RFC reinforces security-by-design through mandatory request signatures and signed acknowledgements. No new cryptographic primitive is introduced by this document. The main security risk addressed is trust ambiguity caused by inconsistent transport semantics across implementations.
 
@@ -73,7 +69,7 @@ The following evolution questions remain open and inform future work:
 1. Slash and underscore action aliasing may need formal deprecation over a defined release window.
 2. Actor capability profiles for Fabric Nodes, BPP, CS, and DS may need publication as a separate normative RFC.
 
-### Examples
+# Examples
 
 Example layered architecture view:
 
@@ -95,6 +91,6 @@ Post-Fulfillment: /rate, /on_rate, /support, /on_support
 Catalog Infra: /catalog/publish, /catalog/on_publish, /catalog/subscription, /catalog/pull, /catalog/master/*
 ```
 
-## Conclusion
+# Conclusion
 
 This RFC establishes a durable architectural baseline for Beckn Protocol v2 by consolidating the philosophy, topology, interaction model, and conformance expectations into a single structure. It does not introduce wire-level migration; relative to the initial draft, this revision primarily restructures the RFC and aligns its wording with the canonical v2.0.0 architecture artifacts.
