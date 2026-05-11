@@ -4,46 +4,41 @@
 ---
 ## What is Beckn Protocol v2?
 
-Beckn Protocol v2 is an AI agent-ready, sector-agnostic, interoperability standard designed to eventually realize an _**Internet of Value**_. Unlike most platforms in any sector, ranging from mobility, retail, logistics, health, manufacturing, finance, energy, to climate, it enables the programmable exchange of value directly between consumers and providers (businesses), without relying on central intermediaries for discovery, routing, and trust. 
+Beckn Protocol v2 is an AI-ready, sector-agnostic, interoperability standard designed to be one of the core building blocks to creating an _**Internet of Value**_. Unlike most platforms today, it enables the programmable exchange of value directly between consumers and providers (businesses), without relying on central intermediaries for discovery, routing, and trust. 
 
-These participating nodes, (a.k.a, Network Participants or NPs), representing consumers and businesses (providers) respectively, implement Beckn Protocol to, perform the four fundamental, peer-to-peer, value-exchange flows namely, **Discovery**, **Contracting**, **Fulfillment**, and **Post-fulfillment**. 
+These participating nodes, (a.k.a, Network Participants or NPs), representing consumers and businesses (providers) respectively, implement Beckn Protocol to, perform the four fundamental value-exchange flows namely, **Discovery**, **Contracting**, **Fulfillment**, and **Post-fulfillment**. 
 
-To perform value-exchange transactions at global scale, the four flows mentioned above are necessary, but not sufficient. NPs also need to mutually establish and maintain _trust_ throughout the exchange. Establishing trust requires identifiability, addressability, discoverability, verifiability and auditability of various components of the transaction at various times. Therefore, these NPs are also tethered to a secure, decentralized, utility-grade, on-chain infrastructure, creating a foundational web of trust. operated by the Networks for Humanity Foundation, eventually creating a global digital fabric of nodes, These NPs also communicate with a few other nodes 
+<i> <h3> But are these four flows sufficient? </h3> </i>
+
+To perform value-exchange transactions at global scale, the four flows mentioned above are necessary, but not sufficient. NPs also need to mutually establish and maintain _trust_ throughout the exchange. Establishing trust requires identifiability, addressability, discoverability, verifiability and auditability of various components of the transaction at various times. Therefore, these NPs are also tethered to a secure, decentralized, utility-grade, on-chain infrastructure, operated by the creating a foundational web of trust. operated by the Networks for Humanity Foundation, eventually creating a global digital fabric of nodes, These NPs also communicate with a few other nodes 
 2. Mutually establish trust Apart from the NPs communicating with each other, they also other with other secure, decentralized, value-exchange utility services for platform . The internetworked nodes network participants weaves global digital fabric for value-exchange through independently operated networked platforms. It defines how a **Consumer Node**, a **Provider Node**, a **Discovery Service**, and the **NFH Fabric** (Fabric Registry + Cataloging Service) communicate to enable discovery, transaction, fulfillment, and post-fulfillment workflows across any domain.
 
-The protocol is governed by the [Networks for Humanity Foundation (NFH)](https://github.com/beckn) and published under CC-BY-NC-SA 4.0 International license
+The Beckn 1.0 and 2.0 protocols are governed by the [Networks for Humanity Foundation (NFH)](networksforhumanity.org) and published under CC-BY-NC-SA 4.0 International license
 
----
+## History
+> Add historical context here
+> Mention the problems Beckn 1.0 doesn't solve
 
-## Active projects implementing Beckn
+Beckn Protocol 1.0 has officially reached its EOS (end-of-support) stage. 
 
+## Implementations
+TBD
 
-## 
+## Specification Components
+TBD
 
-```
-protocol-specifications-v2/     (draft branch)
-├── api/
-│   └── v2.0.0/
-│       ├── beckn.yaml          ← Canonical OpenAPI 3.1.1 contract
-│       └── README.md           ← API package overview and endpoint families
-├── docs/                       ← RFCs and architecture documentation
-│   ├── 00_Keyword_Definitions.md
-│   ├── 02_Design_Philosophy.md ← NFH-001
-│   ├── 03_The_Beckn_Protocol_Stack.md ← NFH-003
-│   └── ...
-├── ACKNOWLEDGEMENTS.md         ← Release-level contributor recognition
-├── CODE_OF_CONDUCT.md
-├── CONTRIBUTING.md
-├── GOVERNANCE.md
-├── LICENSE
-└── README.md
-```
+## Genesis Authors
+TBD
 
-## Maintainers
+## Current Maintainers
+TBD
+
+## Notable Contributors
+TBD
 
 ## Contributing
 
-All contributions flow through the Fabric Working Group. The stages are:
+All contributions start from the Fabric support channel, and may not always end up as a protocol change. The stages are:
 
 **1. Raise a discussion or issue**
 Open a [Discussion](https://github.com/beckn/protocol-specifications-v2/discussions) or [Issue](https://github.com/beckn/protocol-specifications-v2/issues) in this repository. The Fabric Working Group will acknowledge it and discuss whether it is a legitimate concern.
